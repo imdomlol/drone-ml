@@ -1,0 +1,10 @@
+CLAUDE.md
+
+# Training artifacts (working checkpoints, logs, tensorboard runs).
+# Milestone artifacts archived manually outside the repo.
+/sim/runs/
+
+# Python virtual environment.
+/.venv/
+__pycache__/
+*.pyc
